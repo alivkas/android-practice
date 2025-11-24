@@ -6,8 +6,9 @@ data class Profile(
     val avatarUri: String = "",
     val resumeUrl: String = "",
     val position: String = "",
-    val email: String = ""
+    val email: String = "",
+    val favoriteClassTime: String = ""
 ) {
     val isEmpty: Boolean
-        get() = fullName.isEmpty() && avatarUri.isEmpty() && resumeUrl.isEmpty() && position.isEmpty() && email.isEmpty()
+        get() = fullName.isEmpty() && avatarUri.isEmpty() && resumeUrl.isEmpty() && position.isEmpty() && email.isEmpty() && favoriteClassTime.isEmpty()
 }
