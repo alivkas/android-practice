@@ -1,4 +1,4 @@
-package com.example.android_practice.data.manager
+package com.example.feature_profile.manager
 
 import android.app.DownloadManager
 import android.content.Context

@@ -1,9 +1,9 @@
-package com.example.android_practice.data.repository.impl
+package com.example.feature_profile.data.repository.impl
 
 import android.content.Context
 import android.content.SharedPreferences
-import com.example.android_practice.domain.model.Profile
-import com.example.android_practice.domain.repository.ProfileRepository
+import com.example.feature_profile.domain.model.Profile
+import com.example.feature_profile.domain.repository.ProfileRepository
 
 class ProfileRepositoryImpl(
     private val context: Context

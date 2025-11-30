@@ -1,4 +1,4 @@
-package com.example.android_practice.presentation.ui.screens.profile
+package com.example.feature_profile.presentation.ui.screens.profile
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
@@ -6,6 +6,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.Edit
+import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
@@ -115,6 +116,15 @@ fun ProfileContent(
                 if (uiState.profile.email.isNotEmpty()) {
                     ProfileField("Email", uiState.profile.email)
                 }
+
+                if (uiState.profile.favoriteClassTime.isNotEmpty()) {
+                    ProfileFieldWithIcon(
+                        label = "Время любимой пары",
+                        value = uiState.profile.favoriteClassTime,
+                        icon = Icons.Default.Notifications
+                    )
+                }
+
                 if (uiState.message != null) {
                     Text(
                         text = uiState.message,
@@ -175,5 +185,31 @@ fun ProfileField(label: String, value: String) {
             style = MaterialTheme.typography.bodyMedium,
             fontWeight = FontWeight.Medium
         )
+    }
+}
+
+@Composable
+fun ProfileFieldWithIcon(label: String, value: String, icon: androidx.compose.ui.graphics.vector.ImageVector) {
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.primary
+        )
+        Column {
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f)
+            )
+            Text(
+                text = value,
+                style = MaterialTheme.typography.bodyMedium,
+                fontWeight = FontWeight.Medium
+            )
+        }
     }
 }

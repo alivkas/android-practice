@@ -1,5 +1,6 @@
-package com.example.android_practice.data.manager
+package com.example.feature_profile.manager
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -27,9 +28,10 @@ class ImageManager(private val context: Context) {
         }
     }
 
+    @SuppressLint("IntentReset")
     fun getGalleryIntent(): Intent {
         return Intent(Intent.ACTION_PICK, MediaStore.Images.Media.EXTERNAL_CONTENT_URI).apply {
-            type = "image/*"
+            setType("image/*")
         }
     }
 

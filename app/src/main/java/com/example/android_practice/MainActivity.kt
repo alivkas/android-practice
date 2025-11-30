@@ -26,6 +26,7 @@ import com.example.android_practice.di.appModule
 import com.example.android_practice.navigation.BottomNavItem
 import com.example.android_practice.navigation.mainNavGraph
 import com.example.android_practice.presentation.ui.theme.AndroidpracticeTheme
+import com.example.feature_profile.di.profileModule
 import org.koin.android.ext.koin.androidContext
 import org.koin.core.context.GlobalContext.startKoin
 
@@ -35,7 +36,10 @@ class MainActivity : ComponentActivity() {
 
         startKoin {
             androidContext(application)
-            modules(appModule)
+            modules(
+                appModule,
+                profileModule
+            )
         }
 
         setContent {

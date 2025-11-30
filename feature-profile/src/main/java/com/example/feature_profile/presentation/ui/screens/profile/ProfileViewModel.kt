@@ -1,9 +1,10 @@
-package com.example.android_practice.presentation.ui.screens.profile
+package com.example.feature_profile.presentation.ui.screens.profile
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.android_practice.data.manager.DownloadManager
-import com.example.android_practice.domain.usecase.GetProfileUseCase
+import com.example.feature_profile.domain.model.Profile
+import com.example.feature_profile.domain.usecase.GetProfileUseCase
+import com.example.feature_profile.manager.DownloadManager
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -54,7 +55,7 @@ class ProfileViewModel(
 }
 
 data class ProfileUiState(
-    val profile: com.example.android_practice.domain.model.Profile = com.example.android_practice.domain.model.Profile(),
+    val profile: Profile = Profile(),
     val isLoading: Boolean = false,
     val error: String? = null,
     val message: String? = null

@@ -1,6 +1,6 @@
-package com.example.android_practice.domain.repository
+package com.example.feature_profile.domain.repository
 
-import com.example.android_practice.domain.model.Profile
+import com.example.feature_profile.domain.model.Profile
 
 interface ProfileRepository {
     suspend fun saveProfile(profile: Profile)
