@@ -10,8 +10,8 @@ import com.example.android_practice.presentation.ui.screens.favorites.FavoritesS
 import com.example.android_practice.presentation.ui.screens.filters.FilterScreen
 import com.example.android_practice.presentation.ui.screens.moviedetails.MovieDetailsScreen
 import com.example.android_practice.presentation.ui.screens.movielist.MovieListScreen
-import com.example.android_practice.presentation.ui.screens.profile.EditProfileScreen
-import com.example.android_practice.presentation.ui.screens.profile.ProfileScreen
+import com.example.feature_profile.presentation.ui.screens.profile.EditProfileScreen
+import com.example.feature_profile.presentation.ui.screens.profile.ProfileScreen
 
 fun NavGraphBuilder.mainNavGraph(navController: NavHostController) {
     navigation(

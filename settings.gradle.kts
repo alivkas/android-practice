@@ -21,4 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "android-practice"
 include(":app")
- 
+include(":feature-profile")
